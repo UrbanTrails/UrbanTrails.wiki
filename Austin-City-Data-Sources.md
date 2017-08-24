@@ -6,4 +6,3 @@
 
 - https://www.walkscore.com/score/austin-texas
 - https://austin-csrprodcwi.motorolasolutions.com/ServiceRequest.mvc/SRIntake
-- http://leafletjs.com/
